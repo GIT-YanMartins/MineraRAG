@@ -1,0 +1,24 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Cache e artefatos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Banco vetorial local gerado por criar_db.py
+db/
+
+# Configurações de editor e sistema operacional
+.vscode/
+.DS_Store
+Thumbs.db
